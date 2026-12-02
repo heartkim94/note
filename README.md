@@ -51,7 +51,7 @@ health_check.query = |sql|
 
 * **Comments & Multi-line Text**: Supports inline and block comments (`{ }`), raw multi-line strings (`|word|`), and text mode (`|`) with inline structures.
 
-* **Flexible Syntax**: Represents structured data, expressions, and prose.
+* **Flexible Syntax**: Represents structured data, commands, and prose.
 
 ## 2. Syntax
 
@@ -216,7 +216,7 @@ heading = [ h1 | Configuration Guide ]
 
 { Multi-line text mode with inline structures }
 paragraph = [ p
-  | When the server starts, it looks for a [code .config.note]
+  | When the server starts, it looks for a [code | config.note]
   file in the working directory.
 ]
 { [ 'p' 'When the server starts, it looks for a ' [ 'code' 'config.note' ] '\n' 'file in the working directory.' ] }
@@ -248,7 +248,7 @@ port = 8080          { Default HTTP port }
 
 {
 Block comment:
-host = .api.production-site.com
+host = 'api.production-site.com'
 port = 443
 }
 
@@ -488,7 +488,7 @@ article
   [ p
     | Sensitive credentials such as database passwords should [em never]
     be committed to version control. Refer to the
-    [a ;href=.https://example.com/security target=_blank | security handbook] for secret management.
+    [a ;href='https://example.com/security' target=_blank | security handbook] for secret management.
   ]
 ]
 ```
@@ -562,15 +562,15 @@ Keep `.env` files in the root folder; see the [& ;target=_blank [| configuration
 { [l]: click wait, [r]: newline, [p]: page break }
 { Novel style }
 |
-[bg ;src=.library.png time=1000]
-[bgm ;src=.rain.ogg loop=true]
+[bg ;src='library.png' time=1000]
+[bgm ;src='rain.ogg' loop=true]
 
 The rain had been falling since late afternoon,[l] drumming steadily
 against the tall windows of the old library.[l][r]
 I stopped in front of the oak door and held my breath.[l][r]
 
 [wait ;time=500]
-[fg ;src=.alice_calm.png pos=center time=300]
+[fg ;src='alice_calm.png' pos=center time=300]
 
 Alice looked up from her desk.[l] Her eyes were calm,[l] as if she had
 been waiting in the dim room for hours.[l][r]
@@ -582,15 +582,15 @@ She closed the heavy ledger and gestured toward the empty chair.[l][r]
 
 ```text
 { Dialogue-box style }
-[bg ;src=.library.png time=800]
-[fg ;src=.alice_smile.png pos=center]
+[bg ;src='library.png' time=800]
+[fg ;src='alice_smile.png' pos=center]
 
 [say ;name=Alice
   | Thanks for coming out in this rain.[l][r]
   Did anyone see you on the way here?
 ]
 
-[fg ;src=.alice_serious.png]
+[fg ;src='alice_serious.png']
 
 [say ;name=Alice
   | Before you arrived,[l] I found something unusual in the
@@ -609,9 +609,9 @@ She closed the heavy ledger and gestured toward the empty chair.[l][r]
 
 ```text
 ; @context
-  @vocab = .http://example.org/
-  rdfs = .http://www.w3.org/2000/01/rdf-schema#
-  owl = .http://www.w3.org/2002/07/owl#
+  @vocab = 'http://example.org/'
+  rdfs = 'http://www.w3.org/2000/01/rdf-schema#'
+  owl = 'http://www.w3.org/2002/07/owl#'
 
 [ Entity owl:Class ]
 [ Person owl:Class [ rdfs:subClassOf Entity ] ]
