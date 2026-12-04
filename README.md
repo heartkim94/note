@@ -139,7 +139,7 @@ app."user's choice".theme = dark     { app=[ "user's choice"=[ theme=dark ] ] }
 
 ### 2.5 Objects in Arrays
 
-Within an array, a semicolon (`;`) starts an object without nested brackets, grouping subsequent `key=value` pairs until the next `;`, standalone value, or `]`.
+Within an array, a semicolon (`;`) starts an object without nested brackets, grouping subsequent `key=value` pairs until the next `;`, `|`, standalone value, or `]`.
 
 A `;` object can start with a name key, wrapping subsequent `key=value` pairs under that key.
 
