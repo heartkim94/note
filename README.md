@@ -97,7 +97,7 @@ Bare strings can contain any character except whitespace and reserved characters
 
 Dot strings (`.`) start with `.` and read a single word as a raw string until following whitespace or `[ ] = ;`.
 
-Quoted strings (`' '`, `" "`) can contain whitespace, reserved characters, and reserved words.
+Quoted strings use `' '` for raw strings and `" "` for strings with escape sequences.
 
 ```text
 { Bare keys }
@@ -259,8 +259,7 @@ port = 443
 Supports the same data types as JSON.
 
 * **String**: Bare, `.`, `' '`, `" "`, `|`, `|word|`
-  * Single-quoted strings (`' '`) are single-line raw strings.
-  * Double-quoted strings (`" "`) are single-line strings supporting escape sequences: `\n`, `\t`, `\r`, `\b`, `\f`, `\"`, `\\`, and `\u{x...}` (e.g., `\u{41}`, `\u{1F600}`).
+  * Double-quoted strings (`" "`) support escape sequences: `\n`, `\t`, `\r`, `\b`, `\f`, `\"`, `\\`, and `\u{x...}` (e.g., `\u{41}`, `\u{1F600}`).
 
 * **Number**: `1024`, `100_000`, `3.14`, `-5`, `1.2e-3`
 
